@@ -1,4 +1,6 @@
-.DS_Store
-Thumbs.db
+target/
+data/
+apache-maven-*/
+.env
+Token.env
 *.log
-
